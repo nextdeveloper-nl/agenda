@@ -7,10 +7,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'Calendars\CalendarsController@index');
                 Route::get('/actions', 'Calendars\CalendarsController@getActions');
 
-                Route::get('{agenda_calendars}/tags ', 'Calendars\CalendarsController@tags');
-                Route::post('{agenda_calendars}/tags ', 'Calendars\CalendarsController@saveTags');
-                Route::get('{agenda_calendars}/addresses ', 'Calendars\CalendarsController@addresses');
-                Route::post('{agenda_calendars}/addresses ', 'Calendars\CalendarsController@saveAddresses');
+                Route::get('{agenda_calendars}/tags', 'Calendars\CalendarsController@tags');
+                Route::post('{agenda_calendars}/tags', 'Calendars\CalendarsController@saveTags');
+                Route::get('{agenda_calendars}/addresses', 'Calendars\CalendarsController@addresses');
+                Route::post('{agenda_calendars}/addresses', 'Calendars\CalendarsController@saveAddresses');
 
                 Route::get('/{agenda_calendars}/{subObjects}', 'Calendars\CalendarsController@relatedObjects');
                 Route::get('/{agenda_calendars}', 'Calendars\CalendarsController@show');
@@ -28,10 +28,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'CalendarSubscriptions\CalendarSubscriptionsController@index');
                 Route::get('/actions', 'CalendarSubscriptions\CalendarSubscriptionsController@getActions');
 
-                Route::get('{agenda_calendar_subscriptions}/tags ', 'CalendarSubscriptions\CalendarSubscriptionsController@tags');
-                Route::post('{agenda_calendar_subscriptions}/tags ', 'CalendarSubscriptions\CalendarSubscriptionsController@saveTags');
-                Route::get('{agenda_calendar_subscriptions}/addresses ', 'CalendarSubscriptions\CalendarSubscriptionsController@addresses');
-                Route::post('{agenda_calendar_subscriptions}/addresses ', 'CalendarSubscriptions\CalendarSubscriptionsController@saveAddresses');
+                Route::get('{agenda_calendar_subscriptions}/tags', 'CalendarSubscriptions\CalendarSubscriptionsController@tags');
+                Route::post('{agenda_calendar_subscriptions}/tags', 'CalendarSubscriptions\CalendarSubscriptionsController@saveTags');
+                Route::get('{agenda_calendar_subscriptions}/addresses', 'CalendarSubscriptions\CalendarSubscriptionsController@addresses');
+                Route::post('{agenda_calendar_subscriptions}/addresses', 'CalendarSubscriptions\CalendarSubscriptionsController@saveAddresses');
 
                 Route::get('/{agenda_calendar_subscriptions}/{subObjects}', 'CalendarSubscriptions\CalendarSubscriptionsController@relatedObjects');
                 Route::get('/{agenda_calendar_subscriptions}', 'CalendarSubscriptions\CalendarSubscriptionsController@show');
@@ -49,10 +49,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'AddressBooks\AddressBooksController@index');
                 Route::get('/actions', 'AddressBooks\AddressBooksController@getActions');
 
-                Route::get('{agenda_address_books}/tags ', 'AddressBooks\AddressBooksController@tags');
-                Route::post('{agenda_address_books}/tags ', 'AddressBooks\AddressBooksController@saveTags');
-                Route::get('{agenda_address_books}/addresses ', 'AddressBooks\AddressBooksController@addresses');
-                Route::post('{agenda_address_books}/addresses ', 'AddressBooks\AddressBooksController@saveAddresses');
+                Route::get('{agenda_address_books}/tags', 'AddressBooks\AddressBooksController@tags');
+                Route::post('{agenda_address_books}/tags', 'AddressBooks\AddressBooksController@saveTags');
+                Route::get('{agenda_address_books}/addresses', 'AddressBooks\AddressBooksController@addresses');
+                Route::post('{agenda_address_books}/addresses', 'AddressBooks\AddressBooksController@saveAddresses');
 
                 Route::get('/{agenda_address_books}/{subObjects}', 'AddressBooks\AddressBooksController@relatedObjects');
                 Route::get('/{agenda_address_books}', 'AddressBooks\AddressBooksController@show');
@@ -70,10 +70,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'CalendarEvents\CalendarEventsController@index');
                 Route::get('/actions', 'CalendarEvents\CalendarEventsController@getActions');
 
-                Route::get('{agenda_calendar_events}/tags ', 'CalendarEvents\CalendarEventsController@tags');
-                Route::post('{agenda_calendar_events}/tags ', 'CalendarEvents\CalendarEventsController@saveTags');
-                Route::get('{agenda_calendar_events}/addresses ', 'CalendarEvents\CalendarEventsController@addresses');
-                Route::post('{agenda_calendar_events}/addresses ', 'CalendarEvents\CalendarEventsController@saveAddresses');
+                Route::get('{agenda_calendar_events}/tags', 'CalendarEvents\CalendarEventsController@tags');
+                Route::post('{agenda_calendar_events}/tags', 'CalendarEvents\CalendarEventsController@saveTags');
+                Route::get('{agenda_calendar_events}/addresses', 'CalendarEvents\CalendarEventsController@addresses');
+                Route::post('{agenda_calendar_events}/addresses', 'CalendarEvents\CalendarEventsController@saveAddresses');
 
                 Route::get('/{agenda_calendar_events}/{subObjects}', 'CalendarEvents\CalendarEventsController@relatedObjects');
                 Route::get('/{agenda_calendar_events}', 'CalendarEvents\CalendarEventsController@show');
@@ -91,10 +91,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'CalendarEventAttendees\CalendarEventAttendeesController@index');
                 Route::get('/actions', 'CalendarEventAttendees\CalendarEventAttendeesController@getActions');
 
-                Route::get('{agenda_calendar_event_attendees}/tags ', 'CalendarEventAttendees\CalendarEventAttendeesController@tags');
-                Route::post('{agenda_calendar_event_attendees}/tags ', 'CalendarEventAttendees\CalendarEventAttendeesController@saveTags');
-                Route::get('{agenda_calendar_event_attendees}/addresses ', 'CalendarEventAttendees\CalendarEventAttendeesController@addresses');
-                Route::post('{agenda_calendar_event_attendees}/addresses ', 'CalendarEventAttendees\CalendarEventAttendeesController@saveAddresses');
+                Route::get('{agenda_calendar_event_attendees}/tags', 'CalendarEventAttendees\CalendarEventAttendeesController@tags');
+                Route::post('{agenda_calendar_event_attendees}/tags', 'CalendarEventAttendees\CalendarEventAttendeesController@saveTags');
+                Route::get('{agenda_calendar_event_attendees}/addresses', 'CalendarEventAttendees\CalendarEventAttendeesController@addresses');
+                Route::post('{agenda_calendar_event_attendees}/addresses', 'CalendarEventAttendees\CalendarEventAttendeesController@saveAddresses');
 
                 Route::get('/{agenda_calendar_event_attendees}/{subObjects}', 'CalendarEventAttendees\CalendarEventAttendeesController@relatedObjects');
                 Route::get('/{agenda_calendar_event_attendees}', 'CalendarEventAttendees\CalendarEventAttendeesController@show');
@@ -112,10 +112,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'Contacts\ContactsController@index');
                 Route::get('/actions', 'Contacts\ContactsController@getActions');
 
-                Route::get('{agenda_contacts}/tags ', 'Contacts\ContactsController@tags');
-                Route::post('{agenda_contacts}/tags ', 'Contacts\ContactsController@saveTags');
-                Route::get('{agenda_contacts}/addresses ', 'Contacts\ContactsController@addresses');
-                Route::post('{agenda_contacts}/addresses ', 'Contacts\ContactsController@saveAddresses');
+                Route::get('{agenda_contacts}/tags', 'Contacts\ContactsController@tags');
+                Route::post('{agenda_contacts}/tags', 'Contacts\ContactsController@saveTags');
+                Route::get('{agenda_contacts}/addresses', 'Contacts\ContactsController@addresses');
+                Route::post('{agenda_contacts}/addresses', 'Contacts\ContactsController@saveAddresses');
 
                 Route::get('/{agenda_contacts}/{subObjects}', 'Contacts\ContactsController@relatedObjects');
                 Route::get('/{agenda_contacts}', 'Contacts\ContactsController@show');
@@ -133,10 +133,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'Tasks\TasksController@index');
                 Route::get('/actions', 'Tasks\TasksController@getActions');
 
-                Route::get('{agenda_tasks}/tags ', 'Tasks\TasksController@tags');
-                Route::post('{agenda_tasks}/tags ', 'Tasks\TasksController@saveTags');
-                Route::get('{agenda_tasks}/addresses ', 'Tasks\TasksController@addresses');
-                Route::post('{agenda_tasks}/addresses ', 'Tasks\TasksController@saveAddresses');
+                Route::get('{agenda_tasks}/tags', 'Tasks\TasksController@tags');
+                Route::post('{agenda_tasks}/tags', 'Tasks\TasksController@saveTags');
+                Route::get('{agenda_tasks}/addresses', 'Tasks\TasksController@addresses');
+                Route::post('{agenda_tasks}/addresses', 'Tasks\TasksController@saveAddresses');
 
                 Route::get('/{agenda_tasks}/{subObjects}', 'Tasks\TasksController@relatedObjects');
                 Route::get('/{agenda_tasks}', 'Tasks\TasksController@show');
@@ -154,10 +154,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'TaskItems\TaskItemsController@index');
                 Route::get('/actions', 'TaskItems\TaskItemsController@getActions');
 
-                Route::get('{agenda_task_items}/tags ', 'TaskItems\TaskItemsController@tags');
-                Route::post('{agenda_task_items}/tags ', 'TaskItems\TaskItemsController@saveTags');
-                Route::get('{agenda_task_items}/addresses ', 'TaskItems\TaskItemsController@addresses');
-                Route::post('{agenda_task_items}/addresses ', 'TaskItems\TaskItemsController@saveAddresses');
+                Route::get('{agenda_task_items}/tags', 'TaskItems\TaskItemsController@tags');
+                Route::post('{agenda_task_items}/tags', 'TaskItems\TaskItemsController@saveTags');
+                Route::get('{agenda_task_items}/addresses', 'TaskItems\TaskItemsController@addresses');
+                Route::post('{agenda_task_items}/addresses', 'TaskItems\TaskItemsController@saveAddresses');
 
                 Route::get('/{agenda_task_items}/{subObjects}', 'TaskItems\TaskItemsController@relatedObjects');
                 Route::get('/{agenda_task_items}', 'TaskItems\TaskItemsController@show');
@@ -175,10 +175,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'TaskAssignees\TaskAssigneesController@index');
                 Route::get('/actions', 'TaskAssignees\TaskAssigneesController@getActions');
 
-                Route::get('{agenda_task_assignees}/tags ', 'TaskAssignees\TaskAssigneesController@tags');
-                Route::post('{agenda_task_assignees}/tags ', 'TaskAssignees\TaskAssigneesController@saveTags');
-                Route::get('{agenda_task_assignees}/addresses ', 'TaskAssignees\TaskAssigneesController@addresses');
-                Route::post('{agenda_task_assignees}/addresses ', 'TaskAssignees\TaskAssigneesController@saveAddresses');
+                Route::get('{agenda_task_assignees}/tags', 'TaskAssignees\TaskAssigneesController@tags');
+                Route::post('{agenda_task_assignees}/tags', 'TaskAssignees\TaskAssigneesController@saveTags');
+                Route::get('{agenda_task_assignees}/addresses', 'TaskAssignees\TaskAssigneesController@addresses');
+                Route::post('{agenda_task_assignees}/addresses', 'TaskAssignees\TaskAssigneesController@saveAddresses');
 
                 Route::get('/{agenda_task_assignees}/{subObjects}', 'TaskAssignees\TaskAssigneesController@relatedObjects');
                 Route::get('/{agenda_task_assignees}', 'TaskAssignees\TaskAssigneesController@show');
@@ -196,10 +196,10 @@ Route::prefix('agenda')->group(
                 Route::get('/', 'AllContacts\AllContactsController@index');
                 Route::get('/actions', 'AllContacts\AllContactsController@getActions');
 
-                Route::get('{agenda_all_contacts}/tags ', 'AllContacts\AllContactsController@tags');
-                Route::post('{agenda_all_contacts}/tags ', 'AllContacts\AllContactsController@saveTags');
-                Route::get('{agenda_all_contacts}/addresses ', 'AllContacts\AllContactsController@addresses');
-                Route::post('{agenda_all_contacts}/addresses ', 'AllContacts\AllContactsController@saveAddresses');
+                Route::get('{agenda_all_contacts}/tags', 'AllContacts\AllContactsController@tags');
+                Route::post('{agenda_all_contacts}/tags', 'AllContacts\AllContactsController@saveTags');
+                Route::get('{agenda_all_contacts}/addresses', 'AllContacts\AllContactsController@addresses');
+                Route::post('{agenda_all_contacts}/addresses', 'AllContacts\AllContactsController@saveAddresses');
 
                 Route::get('/{agenda_all_contacts}/{subObjects}', 'AllContacts\AllContactsController@relatedObjects');
                 Route::get('/{agenda_all_contacts}', 'AllContacts\AllContactsController@show');
